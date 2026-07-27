@@ -1,7 +1,7 @@
 # Zomato CI/CD Pipeline with Jenkins, SonarQube, Trivy & Docker
 
 This guide walks through setting up a complete CI/CD pipeline on AWS EC2 using Jenkins, SonarQube for code quality analysis, OWASP Dependency-Check and Trivy for security scanning, and Docker for building/deploying the application image.
-
+**Project Link:** https://github.com/dnadkarni369/ZomatoCl-CD
 ## Steps Overview
 
 1. [Launch an Ubuntu (22.04) T2 Large Instance](#step-1--launch-an-ubuntu-2204-t2-large-instance)
